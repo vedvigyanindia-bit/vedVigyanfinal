@@ -1986,5 +1986,38 @@
     "url": "/products/natural-karungali-bracelet-original-certified",
     "inStock": true,
     "createdAt": "2026-11-17T09:34:32.493Z"
+  },
+  {
+    "id": "vv_p55",
+    "category": "rudraksha",
+    "slug": "nepali-dana",
+    "name": "nepali dana",
+    "price": 10,
+    "originalPrice": 300,
+    "discountPercent": 97,
+    "rating": 4.8,
+    "tags": [
+      "rudraksha",
+      "authentic",
+      "vedic"
+    ],
+    "image": "/public/images/products/nepali-dana/1.webp",
+    "imageAlt": "nepali dana - Authentic Ved Vigyan Original Product",
+    "images": [
+      "/public/images/products/nepali-dana/1.webp"
+    ],
+    "certificate": "/public/images/products/nepali-dana/1.webp",
+    "short": "Authentic nepali dana sourced and verified by Ved Vigyan.",
+    "description": "nepali dana is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
+    "bullets": [
+      "100% Authentic natural product with laboratory certificate",
+      "Energized according to traditional Vedic rituals",
+      "Includes authenticity test certificate & usage guide"
+    ],
+    "seoTitle": "nepali dana - Buy Original Online | Ved Vigyan",
+    "seoDescription": "Shop original nepali dana online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
+    "url": "/products/nepali-dana",
+    "inStock": true,
+    "createdAt": "2026-12-07T05:56:06.312Z"
   }
 ]
