@@ -1293,7 +1293,7 @@ window.VED_VIGYAN_DATA = {
     "category": "gemstone-tree",
     "slug": "rose-quartz-tree",
     "name": "Rose Quartz Healing Gemstone Tree",
-    "price": 999,
+    "price": 951,
     "tags": [
       "gemstone-tree",
       "authentic",
@@ -1305,7 +1305,7 @@ window.VED_VIGYAN_DATA = {
       "/product/Ved vigyan products/Rose Quartz Tree/1.webp",
       "/product/Ved vigyan products/Rose Quartz Tree/2.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Rudraksh/3.webp",
+    "certificate": "/product/Ved vigyan products/Rose Quartz Tree/2.webp",
     "short": "Handcrafted Rose Quartz crystal tree for harmony, warmth & positive Vastu vibes.",
     "description": "Rose Quartz Healing Gemstone Tree is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1316,9 +1316,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "Rose Quartz Healing Gemstone Tree - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original Rose Quartz Healing Gemstone Tree online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/rose-quartz-tree",
-    "discountPercent": 19,
-    "originalPrice": 1233,
-    "rating": 4.7
+    "discountPercent": 44,
+    "originalPrice": 1700,
+    "rating": 4.7,
+    "inStock": true,
+    "updatedAt": "2026-12-21T13:26:22.372Z"
   },
   {
     "id": "vv_p35",
