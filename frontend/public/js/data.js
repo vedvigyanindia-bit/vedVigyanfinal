@@ -112,7 +112,7 @@ window.VED_VIGYAN_DATA = {
     "category": "rudraksha",
     "slug": "11-mukhi-rudraksh",
     "name": "11 Mukhi Rudraksha (Ekadasha Mukhi)",
-    "price": 5999,
+    "price": 2999,
     "tags": [
       "rudraksha",
       "authentic",
@@ -140,9 +140,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "11 Mukhi Rudraksha (Ekadasha Mukhi) - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original 11 Mukhi Rudraksha (Ekadasha Mukhi) online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/11-mukhi-rudraksh",
-    "discountPercent": 25,
+    "discountPercent": 63,
     "originalPrice": 7999,
-    "rating": 4.7
+    "rating": 4.7,
+    "inStock": true,
+    "updatedAt": "2026-12-21T13:23:33.095Z"
   },
   {
     "id": "vv_p03",
