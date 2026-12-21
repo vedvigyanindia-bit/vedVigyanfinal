@@ -383,7 +383,7 @@ window.VED_VIGYAN_DATA = {
     "category": "rudraksha",
     "slug": "6-mukhi-rudraksh",
     "name": "6 Mukhi Rudraksha (Shad Mukhi)",
-    "price": 999,
+    "price": 1148,
     "tags": [
       "rudraksha",
       "authentic",
@@ -407,9 +407,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "6 Mukhi Rudraksha (Shad Mukhi) - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original 6 Mukhi Rudraksha (Shad Mukhi) online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/6-mukhi-rudraksh",
-    "discountPercent": 35,
-    "originalPrice": 1537,
-    "rating": 4.7
+    "discountPercent": 40,
+    "originalPrice": 1900,
+    "rating": 4.7,
+    "inStock": true,
+    "updatedAt": "2026-12-21T13:25:23.569Z"
   },
   {
     "id": "vv_p11",
