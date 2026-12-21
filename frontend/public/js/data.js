@@ -2038,9 +2038,9 @@ window.VED_VIGYAN_DATA = {
     "category": "zodiac-bracelet",
     "slug": "natural-karungali-bracelet-original-certified",
     "name": "Natural Karungali Bracelet Original Certified",
-    "price": 720,
-    "originalPrice": 1491,
-    "discountPercent": 52,
+    "price": 799,
+    "originalPrice": 2500,
+    "discountPercent": 68,
     "rating": 4.8,
     "tags": [
       "zodiac-bracelet",
@@ -2073,7 +2073,8 @@ window.VED_VIGYAN_DATA = {
     "seoDescription": "Shop original Natural Karungali Bracelet Original Certified online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/natural-karungali-bracelet-original-certified",
     "inStock": true,
-    "createdAt": "2026-11-17T09:34:32.493Z"
+    "createdAt": "2026-11-17T09:34:32.493Z",
+    "updatedAt": "2026-12-21T13:29:55.233Z"
   },
   {
     "id": "vv_p55",
