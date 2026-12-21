@@ -1376,7 +1376,7 @@ window.VED_VIGYAN_DATA = {
     "category": "mala",
     "slug": "silver-cap-karungali-mala",
     "name": "Silver Cap Original Karungali Mala",
-    "price": 999,
+    "price": 951,
     "tags": [
       "mala",
       "authentic",
@@ -1400,9 +1400,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "Silver Cap Original Karungali Mala - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original Silver Cap Original Karungali Mala online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/silver-cap-karungali-mala",
-    "discountPercent": 33,
-    "originalPrice": 1491,
-    "rating": 4.9
+    "discountPercent": 47,
+    "originalPrice": 1800,
+    "rating": 4.9,
+    "inStock": true,
+    "updatedAt": "2026-12-21T13:26:41.409Z"
   },
   {
     "id": "vv_p37",
