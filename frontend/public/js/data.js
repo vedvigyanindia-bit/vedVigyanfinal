@@ -1993,8 +1993,8 @@ window.VED_VIGYAN_DATA = {
     "slug": "rudraksha-mala-for-men-original-natural-rudraksha-beads",
     "name": "Rudraksha Mala for Men – Original Natural Rudraksha Beads",
     "price": 950,
-    "originalPrice": 1491,
-    "discountPercent": 36,
+    "originalPrice": 2500,
+    "discountPercent": 62,
     "rating": 4.8,
     "tags": [
       "rudraksha",
@@ -2030,7 +2030,8 @@ window.VED_VIGYAN_DATA = {
     "seoDescription": "Shop original Rudraksha Mala for Men – Original Natural Rudraksha Beads online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/rudraksha-mala-for-men-original-natural-rudraksha-beads",
     "inStock": true,
-    "createdAt": "2026-11-16T08:56:36.150Z"
+    "createdAt": "2026-11-16T08:56:36.150Z",
+    "updatedAt": "2026-12-21T13:29:32.442Z"
   },
   {
     "id": "vv_p54",
