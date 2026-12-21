@@ -927,7 +927,7 @@ window.VED_VIGYAN_DATA = {
     "category": "mala",
     "slug": "karungali-rudraksh-silver-cap-mala",
     "name": "Karungali Rudraksha Silver Cap Mala",
-    "price": 999,
+    "price": 970,
     "tags": [
       "mala",
       "authentic",
@@ -939,7 +939,7 @@ window.VED_VIGYAN_DATA = {
       "/product/Ved vigyan products/Karungali Rudraksh Silver Cap Mala/1.webp",
       "/product/Ved vigyan products/Karungali Rudraksh Silver Cap Mala/2.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Rudraksh/3.webp",
+    "certificate": "/product/Ved vigyan products/Karungali Rudraksh Silver Cap Mala/2.webp",
     "short": "Combination Karungali wood and Rudraksha mala with pure silver cap finish.",
     "description": "Karungali Rudraksha Silver Cap Mala is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -950,9 +950,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "Karungali Rudraksha Silver Cap Mala - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original Karungali Rudraksha Silver Cap Mala online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/karungali-rudraksh-silver-cap-mala",
-    "discountPercent": 25,
-    "originalPrice": 1332,
-    "rating": 4.2
+    "discountPercent": 61,
+    "originalPrice": 2500,
+    "rating": 4.2,
+    "inStock": true,
+    "updatedAt": "2026-12-21T13:30:21.380Z"
   },
   {
     "id": "vv_p26",
