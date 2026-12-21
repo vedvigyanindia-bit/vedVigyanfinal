@@ -1807,9 +1807,9 @@ window.VED_VIGYAN_DATA = {
     "category": "mala",
     "slug": "original-kamal-gatta-mala-108-1-beads",
     "name": "Original Kamal Gatta Mala 108+1 Beads",
-    "price": 1199,
-    "originalPrice": 1700,
-    "discountPercent": 29,
+    "price": 1250,
+    "originalPrice": 5000,
+    "discountPercent": 75,
     "rating": 4.8,
     "tags": [
       "mala",
@@ -1836,7 +1836,7 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/original-kamal-gatta-mala-108-1-beads",
     "inStock": true,
     "createdAt": "2026-11-02T10:04:22.876Z",
-    "updatedAt": "2026-11-03T06:12:10.174Z"
+    "updatedAt": "2026-12-21T13:28:54.251Z"
   },
   {
     "id": "vv_p49",
