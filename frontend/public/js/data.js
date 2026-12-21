@@ -75,7 +75,7 @@ window.VED_VIGYAN_DATA = {
     "category": "rudraksha",
     "slug": "10-mukhi-rudraksh",
     "name": "10 Mukhi Rudraksha (Dasha Mukhi)",
-    "price": 2999,
+    "price": 2599,
     "tags": [
       "rudraksha",
       "authentic",
@@ -103,9 +103,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "10 Mukhi Rudraksha (Dasha Mukhi) - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original 10 Mukhi Rudraksha (Dasha Mukhi) online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/10-mukhi-rudraksh",
-    "discountPercent": 18,
+    "discountPercent": 29,
     "originalPrice": 3657,
-    "rating": 4.2
+    "rating": 4.2,
+    "inStock": true,
+    "updatedAt": "2026-12-21T13:24:28.124Z"
   },
   {
     "id": "vv_p02",
