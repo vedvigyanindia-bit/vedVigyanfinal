@@ -1919,9 +1919,9 @@ window.VED_VIGYAN_DATA = {
     "category": "puja-items",
     "slug": "7-horses-on-raw-pyrite-frame",
     "name": "7 Horses on Raw Pyrite Frame",
-    "price": 1150,
-    "originalPrice": 1750,
-    "discountPercent": 34,
+    "price": 951,
+    "originalPrice": 5000,
+    "discountPercent": 81,
     "rating": 4.8,
     "tags": [
       "puja-items",
@@ -1952,7 +1952,8 @@ window.VED_VIGYAN_DATA = {
     "seoDescription": "Shop original 7 Horses on Raw Pyrite Frame online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/7-horses-on-raw-pyrite-frame",
     "inStock": true,
-    "createdAt": "2026-11-14T11:37:17.952Z"
+    "createdAt": "2026-11-14T11:37:17.952Z",
+    "updatedAt": "2026-12-21T13:29:15.530Z"
   },
   {
     "id": "vv_p52",
