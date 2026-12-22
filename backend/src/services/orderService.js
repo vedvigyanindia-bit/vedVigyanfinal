@@ -41,8 +41,14 @@ async function createOrder({ customer, items, razorpayOrderId, razorpayPaymentId
   }
 
   const subtotal = items.reduce((sum, item) => sum + item.qty * item.price, 0);
-  const prepaidDiscount = Math.round(subtotal * 0.05); // 5% Prepaid Discount
-  const shipping = subtotal >= 999 ? 0 : 99;
+  const freeShippingIds = new Set(['vv_5mukhi_arun_valley_499', 'vv_5mukhi_arun_valley_499_siddhi']);
+  const paidItems = items.filter(it => !it.isFreeGift && it.id !== 'free_5_mukhi_rudraksha' && Number(it.price || 0) > 0);
+  const isSpecialFreeShipping =
+    paidItems.length > 0 &&
+    paidItems.some(it => it.id === 'vv_5mukhi_arun_valley_499') &&
+    paidItems.every(it => freeShippingIds.has(it.id));
+  const prepaidDiscount = isSpecialFreeShipping ? 0 : Math.round(subtotal * 0.05); // 5% Prepaid Discount
+  const shipping = isSpecialFreeShipping ? 0 : (subtotal >= 999 ? 0 : 99);
   const amount = subtotal - prepaidDiscount + shipping;
   const quantity = items.reduce((sum, item) => sum + item.qty, 0);
   const orderId = generateUniqueOrderId();

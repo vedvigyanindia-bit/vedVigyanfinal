@@ -1,4 +1,5 @@
 const {
+  calculatePrepaidTotals,
   createRazorpayOrder,
   createReceipt,
   parseCheckoutPayload,
@@ -13,10 +14,8 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const { customer, items, amount: subtotal } = parseCheckoutPayload(req.body);
-    const prepaidDiscount = Math.round(subtotal * 0.05); // 5% Prepaid Discount
-    const shipping = subtotal >= 999 ? 0 : 99;
-    const amount = subtotal - prepaidDiscount + shipping;
+    const { customer, items } = parseCheckoutPayload(req.body);
+    const { amount } = calculatePrepaidTotals(items);
     validateCheckoutPayload(customer, items, amount);
 
     const receipt = createReceipt();

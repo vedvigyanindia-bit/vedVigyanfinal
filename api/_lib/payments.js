@@ -39,6 +39,31 @@ function calculateAmount(items) {
   return items.reduce((sum, item) => sum + item.qty * item.price, 0);
 }
 
+const FREE_SHIPPING_PREPAID_IDS = new Set([
+  "vv_5mukhi_arun_valley_499",
+  "vv_5mukhi_arun_valley_499_siddhi"
+]);
+
+function calculatePrepaidTotals(items = []) {
+  const subtotal = calculateAmount(items);
+  const paidItems = items.filter(
+    (it) => !it.isFreeGift && it.id !== "free_5_mukhi_rudraksha" && Number(it.price || 0) > 0
+  );
+  const isSpecialFreeShipping =
+    paidItems.length > 0 &&
+    paidItems.some((it) => it.id === "vv_5mukhi_arun_valley_499") &&
+    paidItems.every((it) => FREE_SHIPPING_PREPAID_IDS.has(it.id));
+
+  if (isSpecialFreeShipping) {
+    return { subtotal, prepaidDiscount: 0, shipping: 0, amount: subtotal };
+  }
+
+  const prepaidDiscount = Math.round(subtotal * 0.05); // 5% Prepaid Discount
+  const shipping = subtotal >= 999 ? 0 : 99;
+  const amount = subtotal - prepaidDiscount + shipping;
+  return { subtotal, prepaidDiscount, shipping, amount };
+}
+
 function createReceipt() {
   return `vv_${Date.now()}_${crypto.randomBytes(3).toString("hex")}`;
 }
@@ -133,6 +158,7 @@ async function saveOrderRecord({ customer, items, paymentMethod = "razorpay", ra
 }
 
 module.exports = {
+  calculatePrepaidTotals,
   createInternalOrderId,
   createRazorpayOrder,
   createReceipt,
