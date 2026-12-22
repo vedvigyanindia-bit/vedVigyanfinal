@@ -230,33 +230,50 @@
   color: #8a1a23;
 }
 
+/* ─── Product Page Wrapper & Base Mobile-Safe Defaults ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.po-price-wrap,
+#productPrice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
 .po-price-now {
   font-size: 30px;
   font-weight: 900;
   color: #8a1a23;
+  line-height: 1.1;
 }
 
 .po-price-mrp {
   font-size: 17px;
   color: #8c8c8c;
   text-decoration: line-through;
-  margin-left: 8px;
+  margin-left: 0;
 }
 
 .po-price-save {
   display: inline-block;
-  margin-left: 10px;
+  margin-left: 0;
   background: #e6f4ea;
   color: #1e7e34;
   font-size: 12px;
   font-weight: 800;
   padding: 3px 10px;
   border-radius: 999px;
+  white-space: nowrap;
 }
 
 .po-price-prepaid-tag {
   display: inline-block;
-  margin-left: 8px;
+  margin-left: 0;
   background: #8a1a23;
   color: #ffe699;
   font-size: 11px;
@@ -266,6 +283,7 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
   vertical-align: middle;
+  white-space: nowrap;
 }
 
 .po-main-btns-single {
@@ -315,6 +333,19 @@
   padding: 0 20px;
 }
 
+.po-tabs-section {
+  max-width: 1200px;
+  margin: 48px auto;
+  padding: 32px;
+  width: calc(100% - 40px);
+}
+
+.po-journey-wrap {
+  max-width: 1200px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+}
+
 /* Override home-luxury.css `.pdp-tab-panel { display: none !important; }` */
 .pdp-tabs-section .pdp-tab-panel {
   display: none !important;
@@ -329,6 +360,47 @@
   max-width: 1200px;
   margin: 0 auto 48px;
   padding: 0 20px;
+}
+
+/* Override home-luxury.css nowrap flex row so all 4 review cards are visible & responsive */
+.po-reviews-wrap .vv-reviews-section {
+  margin: 0;
+  overflow: visible;
+}
+
+.po-reviews-wrap .vv-rev-grid-cards {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-wrap: initial !important;
+}
+
+.po-reviews-wrap .vv-user-rev-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  flex-shrink: 1 !important;
+  box-sizing: border-box !important;
+}
+
+.po-reviews-wrap .lux-review-text {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Allow trust bar to wrap cleanly on narrow mobile screens */
+.po-trust-bar-fix {
+  flex-wrap: wrap !important;
+  gap: 8px 14px !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+@media (max-width: 1024px) {
+  .po-reviews-wrap .vv-rev-grid-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
 }
 
 /* ─── Bottom Video Showcase Section ─── */
@@ -724,8 +796,15 @@
 }
 
 @media (max-width: 768px) {
+  body.lux-home {
+    padding-bottom: 76px;
+  }
+
   .po-hero-banner img {
-    max-height: 360px;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: cover;
   }
 
   .po-hero-banner-overlay {
@@ -734,16 +813,330 @@
     padding: 18px 16px;
   }
 
-  .po-form-grid {
-    grid-template-columns: 1fr;
+  .lux-pdp {
+    padding-top: 14px !important;
+    padding-bottom: 12px !important;
   }
 
-  .po-video-section {
-    margin: 32px 12px 48px;
-    padding: 24px 16px;
+  .po-gallery-badge {
+    top: 10px;
+    left: 10px;
+    font-size: 10px;
+    padding: 4px 10px;
+  }
+
+  /* Compact horizontal swipeable thumbnail strip on mobile */
+  .po-thumb-strip {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 6px;
+    margin-top: 10px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  .po-thumb-btn {
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    scroll-snap-align: start;
+  }
+
+  .pdp-rating {
+    flex-wrap: wrap !important;
+    gap: 4px 8px !important;
+    font-size: 12.5px !important;
   }
 
   .po-price-now {
     font-size: 26px;
+  }
+
+  .po-price-mrp {
+    font-size: 15px;
+  }
+
+  .po-prepaid-banner-note {
+    padding: 10px 12px;
+    font-size: 12.5px;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .pdp-count {
+    font-size: 12.5px !important;
+    padding: 10px 12px !important;
+    text-align: center !important;
+  }
+
+  .pdp-siddhi {
+    padding: 12px 14px !important;
+  }
+
+  .po-btn-prepaid-buy {
+    font-size: 13.5px;
+    padding: 12px 14px;
+    min-height: 52px;
+    gap: 8px 10px;
+  }
+
+  .po-no-cod-line {
+    font-size: 12px;
+  }
+
+  .po-auth-wrap {
+    margin: 24px auto;
+    padding: 0 14px;
+  }
+
+  .vv-cert-preview-box {
+    padding: 12px;
+  }
+
+  .vv-cert-preview-box img {
+    width: 100%;
+    max-height: 300px;
+  }
+
+  .po-tabs-section {
+    width: calc(100% - 28px);
+    margin: 24px 14px;
+    padding: 18px 14px;
+    border-radius: 14px;
+  }
+
+  .pdp-tabs-header {
+    gap: 18px;
+    margin-bottom: 18px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .pdp-tab-btn {
+    font-size: 15px;
+    padding: 10px 4px;
+  }
+
+  .pdp-desc-text {
+    font-size: 14.5px !important;
+    line-height: 1.75 !important;
+  }
+
+  .pdp-spec-table th,
+  .pdp-spec-table td {
+    padding: 11px 12px;
+    font-size: 13px;
+    vertical-align: top;
+  }
+
+  .pdp-spec-table th {
+    width: 38%;
+  }
+
+  .pdp-faq-accordion-header {
+    padding: 14px 14px;
+    font-size: 14px;
+    gap: 10px;
+    line-height: 1.4;
+  }
+
+  .pdp-faq-toggle-icon {
+    flex-shrink: 0;
+  }
+
+  .pdp-faq-accordion-body {
+    padding: 12px 14px 16px;
+    font-size: 13.5px;
+  }
+
+  .po-journey-wrap {
+    margin: 0 auto 28px;
+    padding: 0 14px;
+  }
+
+  .po-journey-wrap .lux-section-head,
+  .po-reviews-wrap .lux-section-head,
+  .po-video-section .lux-section-head {
+    margin-bottom: 20px !important;
+  }
+
+  .po-journey-wrap .lux-section-title,
+  .po-reviews-wrap .lux-section-title,
+  .po-video-section .lux-section-title {
+    font-size: clamp(22px, 6vw, 30px) !important;
+  }
+
+  .vv-journey-card {
+    padding: 16px;
+  }
+
+  .vv-journey-img-wrap {
+    min-height: 150px;
+    max-height: 220px;
+  }
+
+  .po-reviews-wrap {
+    margin: 0 auto 32px;
+    padding: 0 14px;
+  }
+
+  .po-reviews-wrap .vv-reviews-summary-bar {
+    flex-direction: column;
+    text-align: center;
+    padding: 18px 16px;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .po-reviews-wrap .vv-rev-score {
+    font-size: 34px;
+  }
+
+  .po-reviews-wrap .vv-rev-grid-cards {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  .po-reviews-wrap .vv-user-rev-card {
+    padding: 16px;
+  }
+
+  .po-video-section {
+    width: calc(100% - 28px);
+    margin: 24px 14px 40px;
+    padding: 20px 14px;
+    border-radius: 14px;
+  }
+
+  .po-video-frame {
+    border-radius: 12px;
+  }
+
+  /* Modal bottom-friendly mobile layout */
+  .po-modal-backdrop {
+    padding: 10px;
+    align-items: flex-end;
+  }
+
+  .po-modal {
+    max-height: 92dvh;
+    border-radius: 16px 16px 12px 12px;
+  }
+
+  .po-modal-head {
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  .po-modal-head h3 {
+    font-size: 17px;
+  }
+
+  .po-modal-close {
+    flex-shrink: 0;
+  }
+
+  .po-modal-body {
+    padding: 16px 16px 20px;
+  }
+
+  .po-form-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form field focus */
+  .po-form-field input,
+  .po-form-field textarea {
+    font-size: 16px;
+  }
+
+  .po-summary-row {
+    font-size: 12.5px;
+    gap: 8px;
+  }
+
+  .po-summary-row.total {
+    font-size: 15px;
+  }
+
+  .po-pay-submit {
+    font-size: 14px;
+    padding: 13px 16px;
+  }
+
+  /* Sticky bottom bar with safe area inset */
+  .po-sticky-bar {
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom));
+  }
+
+  .po-sticky-inner {
+    gap: 10px;
+  }
+
+  .po-sticky-info img {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .po-sticky-info b {
+    font-size: 12.5px;
+    max-width: 170px;
+  }
+
+  .po-sticky-info span {
+    font-size: 11.5px;
+  }
+
+  .po-sticky-btn {
+    font-size: 11.5px;
+    padding: 9px 12px;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .pdp-benefits-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  .pdp-benefit-card {
+    padding: 16px 14px !important;
+  }
+
+  .pdp-spec-table th,
+  .pdp-spec-table td {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+  }
+
+  .pdp-spec-table th {
+    border-bottom: none;
+    padding-bottom: 2px;
+    font-size: 12px;
+  }
+
+  .pdp-spec-table td {
+    padding-top: 2px;
+    padding-bottom: 12px;
+  }
+
+  .po-sticky-info b {
+    max-width: 135px;
+  }
+
+  .po-btn-prepaid-buy .btn-main-text {
+    font-size: 12.5px;
+    text-align: center;
+  }
+
+  .pdp-trust-bar {
+    font-size: 11px !important;
+    padding: 10px 10px !important;
   }
 }

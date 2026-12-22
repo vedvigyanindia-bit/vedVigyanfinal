@@ -22,7 +22,7 @@
     // Top Hero Banner (clean full artwork, no text overlay)
     banner: {
       desktopImg: "/public/images/banner/5-mukhi-arun-valley-banner.jpg",
-      mobileImg: "/public/images/banner/5-mukhi-arun-valley-banner.jpg",
+      mobileImg: "/public/images/banner/5-mukhi-arun-valley-banner-mob.jpg",
       alt: "Ved Vigyan — 5 Mukhi Nepali Rudraksha (Arun Valley), Blessed by the Grace of Hanuman Ji"
     },
 
