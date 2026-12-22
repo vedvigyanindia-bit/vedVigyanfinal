@@ -46,11 +46,11 @@ window.VED_VIGYAN_DATA = {
   "categories": [
   {
     "id": "all",
-    "label": "All Products (55)"
+    "label": "All Products (56)"
   },
   {
     "id": "rudraksha",
-    "label": "Original Nepal Rudraksha (19)"
+    "label": "Original Nepal Rudraksha (20)"
   },
   {
     "id": "mala",
@@ -2119,6 +2119,48 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/abhimantrit-7-mukhi-nepali-rudraksha",
     "inStock": true,
     "createdAt": "2026-12-21T13:06:12.052Z"
+  },
+  {
+    "id": "vv_p56",
+    "category": "rudraksha",
+    "slug": "powerfull-nazar-suraksha-yantra",
+    "name": "Powerfull Nazar Suraksha Yantra ( Combination 5 Mukhi + Evil Eye Pendant ) | 100% Successful",
+    "price": 951,
+    "originalPrice": 1800,
+    "discountPercent": 47,
+    "rating": 4.8,
+    "tags": [
+      "rudraksha",
+      "authentic",
+      "vedic"
+    ],
+    "image": "/public/images/products/powerfull-nazar-suraksha-yantra/1.webp",
+    "imageAlt": "Powerfull Nazar Suraksha Yantra ( Combination 5 Mukhi + Evil Eye Pendant ) | 100% Successful - Authentic Ved Vigyan Original Product",
+    "images": [
+      "/public/images/products/powerfull-nazar-suraksha-yantra/1.webp",
+      "/public/images/products/powerfull-nazar-suraksha-yantra/2.webp",
+      "/public/images/products/powerfull-nazar-suraksha-yantra/3.webp",
+      "/public/images/products/powerfull-nazar-suraksha-yantra/4.webp",
+      "/public/images/products/powerfull-nazar-suraksha-yantra/5.webp",
+      "/public/images/products/powerfull-nazar-suraksha-yantra/6.webp"
+    ],
+    "certificate": "/public/images/products/powerfull-nazar-suraksha-yantra/6.webp",
+    "short": "A Powerful Combination of 5 Mukhi Rudraksha & Evil Eye for Spiritual Protection and Positive Energy.",
+    "description": "Powerful Nazar Suraksha Yantra – 5 Mukhi Rudraksha + Evil Eye Pendant\n\nProtect your positive energy and embrace spiritual well-being with the Powerful Nazar Suraksha Yantra from Ved Vigyan. This unique combination features two 5 Mukhi Rudraksha beads paired with an Evil Eye Pendant, beautifully arranged on a red thread.\n\nSpiritual Significance:\n\n5 Mukhi Rudraksha: Traditionally associated with Lord Shiva, the 5 Mukhi Rudraksha is considered a symbol of peace, balance, meditation and spiritual growth.\n\nEvil Eye Pendant: The Evil Eye symbol is traditionally believed to protect against negative energies, jealousy and unwanted Nazar.\n\nRed Thread: Traditionally associated with protection and auspiciousness, the red thread completes this spiritual combination.\n\nWhy Choose This Combination?\n\nCombines the spiritual significance of 5 Mukhi Rudraksha with the traditional Evil Eye symbol.\n\nDesigned for everyday spiritual wear.\n\nA meaningful accessory for those seeking positivity and peace.\n\nSuitable for both men and women.\n\nBring home the Powerful Nazar Suraksha Yantra from Ved Vigyan and embrace the traditional symbols of spiritual protection and positivity.\n\nVED VIGYAN – Divine Wisdom & Sacred Jewels",
+    "bullets": [
+      "Combination of 2 Natural 5 Mukhi Rudraksha Beads & Evil Eye Pendant",
+      "Traditional Nazar Suraksha Design",
+      "5 Mukhi Rudraksha Associated with Peace and Spiritual Well-being",
+      "Evil Eye Symbol Traditionally Believed to Ward Off Negative Nazar",
+      "Comfortable Red Thread for Everyday Wear",
+      "Suitable for Men and Women",
+      "A Meaningful Spiritual Accessory for Daily Wear"
+    ],
+    "seoTitle": "Powerfull Nazar Suraksha Yantra ( Combination 5 Mukhi + Evil Eye Pendant ) | 100% Successful - Buy Original Online | Ved Vigyan",
+    "seoDescription": "Shop original Powerfull Nazar Suraksha Yantra ( Combination 5 Mukhi + Evil Eye Pendant ) | 100% Successful online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
+    "url": "/products/powerfull-nazar-suraksha-yantra",
+    "inStock": true,
+    "createdAt": "2026-12-22T08:44:56.505Z"
   }
 ]
 };
