@@ -587,7 +587,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 5000,
     "rating": 4.8,
     "inStock": true,
-    "updatedAt": "2026-12-23T09:44:10.546Z"
+    "updatedAt": "2026-12-23T09:44:39.124Z"
   },
   {
     "id": "vv_p16",
