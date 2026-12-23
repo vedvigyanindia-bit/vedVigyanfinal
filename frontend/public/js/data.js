@@ -120,18 +120,18 @@ window.VED_VIGYAN_DATA = {
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/11 Mukhi Rudraksh/1.webp",
+    "image": "/public/images/products/11-mukhi-rudraksh/1.webp",
     "imageAlt": "11 Mukhi Rudraksha (Ekadasha Mukhi) - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/1.webp",
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/2.webp",
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/3-benefits.jpg",
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/4-beej-mantra.jpg",
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/5-deity-planet.jpg",
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/6-how-to-wear.jpg",
-      "/product/Ved vigyan products/11 Mukhi Rudraksh/7-certificate.webp"
+      "/public/images/products/11-mukhi-rudraksh/1.webp",
+      "/public/images/products/11-mukhi-rudraksh/2.webp",
+      "/public/images/products/11-mukhi-rudraksh/3.webp",
+      "/public/images/products/11-mukhi-rudraksh/4.webp",
+      "/public/images/products/11-mukhi-rudraksh/5.webp",
+      "/public/images/products/11-mukhi-rudraksh/6.webp",
+      "/public/images/products/11-mukhi-rudraksh/7.webp"
     ],
-    "certificate": "/product/Ved vigyan products/11 Mukhi Rudraksh/7-certificate.webp",
+    "certificate": "/public/images/products/11-mukhi-rudraksh/7.webp",
     "short": "Authentic 11 Mukhi Rudraksha for courage, devotion, and Lord Hanuman's grace.",
     "description": "11 Mukhi Rudraksha (Ekadasha Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -146,7 +146,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 7999,
     "rating": 4.7,
     "inStock": true,
-    "updatedAt": "2026-12-21T13:23:33.095Z"
+    "updatedAt": "2026-12-23T09:20:28.894Z"
   },
   {
     "id": "vv_p03",
