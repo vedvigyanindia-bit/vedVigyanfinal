@@ -146,7 +146,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 7999,
     "rating": 4.7,
     "inStock": true,
-    "updatedAt": "2026-12-23T09:20:28.894Z"
+    "updatedAt": "2026-12-23T09:22:19.310Z"
   },
   {
     "id": "vv_p03",
