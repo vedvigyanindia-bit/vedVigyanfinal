@@ -10,18 +10,20 @@
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/10 Mukhi Rudraksh/1.webp",
+    "image": "/public/images/products/10-mukhi-rudraksh/1.webp",
     "imageAlt": "10 Mukhi Rudraksha (Dasha Mukhi) - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/1.webp",
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/2.webp",
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/3-benefits.jpg",
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/4-beej-mantra.jpg",
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/5-rashi-zodiac.jpg",
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/6-testimonials.jpg",
-      "/product/Ved vigyan products/10 Mukhi Rudraksh/7-certificate.webp"
+      "/public/images/products/10-mukhi-rudraksh/1.webp",
+      "/public/images/products/10-mukhi-rudraksh/2.webp",
+      "/public/images/products/10-mukhi-rudraksh/3.webp",
+      "/public/images/products/10-mukhi-rudraksh/4.webp",
+      "/public/images/products/10-mukhi-rudraksh/5.webp",
+      "/public/images/products/10-mukhi-rudraksh/6.webp",
+      "/public/images/products/10-mukhi-rudraksh/7.webp",
+      "/public/images/products/10-mukhi-rudraksh/8.webp",
+      "/public/images/products/10-mukhi-rudraksh/9.webp"
     ],
-    "certificate": "/product/Ved vigyan products/10 Mukhi Rudraksh/7-certificate.webp",
+    "certificate": "/public/images/products/10-mukhi-rudraksh/9.webp",
     "short": "Authentic 10 Mukhi Rudraksha for divine protection from negative energies & peace.",
     "description": "10 Mukhi Rudraksha (Dasha Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -36,7 +38,7 @@
     "originalPrice": 3657,
     "rating": 4.2,
     "inStock": true,
-    "updatedAt": "2026-12-21T13:24:28.124Z"
+    "updatedAt": "2026-12-24T08:00:40.339Z"
   },
   {
     "id": "vv_p02",
