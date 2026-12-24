@@ -126,14 +126,19 @@
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/2 Mukhi Rudraksh/1.webp",
+    "image": "/public/images/products/2-mukhi-rudraksh/1.webp",
     "imageAlt": "2 Mukhi Rudraksha (Dwi Mukhi) - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/2 Mukhi Rudraksh/1.webp",
-      "/product/Ved vigyan products/2 Mukhi Rudraksh/2.webp",
-      "/product/Ved vigyan products/2 Mukhi Rudraksh/3.webp"
+      "/public/images/products/2-mukhi-rudraksh/1.webp",
+      "/public/images/products/2-mukhi-rudraksh/2.webp",
+      "/public/images/products/2-mukhi-rudraksh/3.webp",
+      "/public/images/products/2-mukhi-rudraksh/4.webp",
+      "/public/images/products/2-mukhi-rudraksh/5.webp",
+      "/public/images/products/2-mukhi-rudraksh/6.webp",
+      "/public/images/products/2-mukhi-rudraksh/7.webp",
+      "/public/images/products/2-mukhi-rudraksh/8.webp"
     ],
-    "certificate": "/product/Ved vigyan products/2 Mukhi Rudraksh/3.webp",
+    "certificate": "/public/images/products/2-mukhi-rudraksh/8.webp",
     "short": "Authentic 2 Mukhi Rudraksha for unity, harmony, and peace of mind.",
     "description": "2 Mukhi Rudraksha (Dwi Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -146,7 +151,9 @@
     "url": "/products/2-mukhi-rudraksh",
     "originalPrice": 2500,
     "discountPercent": 20,
-    "rating": 4.9
+    "rating": 4.9,
+    "inStock": true,
+    "updatedAt": "2026-12-24T09:26:12.427Z"
   },
   {
     "id": "vv_p05",
