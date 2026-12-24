@@ -1800,12 +1800,17 @@ window.VED_VIGYAN_DATA = {
       "authentic",
       "vedic"
     ],
-    "image": "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/1.jpg",
+    "image": "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/1.webp",
     "imageAlt": "Original 7 Mukhi Rudraksha (Sapta Mukhi) | Special Pooja Abimantrit - Authentic Ved Vigyan Original Product",
     "images": [
-      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/1.jpg"
+      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/1.webp",
+      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/2.webp",
+      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/3.webp",
+      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/4.webp",
+      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/5.webp",
+      "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/6.webp"
     ],
-    "certificate": "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/1.jpg",
+    "certificate": "/public/images/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified/6.webp",
     "short": "Original lab-certified Nepali 7 Mukhi (Sapta Mukhi) Rudraksha for prosperity, stability and Mahalakshmi’s blessings.",
     "description": "Original 7 Mukhi Rudraksha (Sapta Mukhi) – Nepali, Lab Certified\n\nThe 7 Mukhi Rudraksha, also called Sapta Mukhi Rudraksha, is a natural bead with seven lines (mukhis) running from top to bottom. This original Nepali 7 Mukhi Rudraksha is lab tested and comes with an authenticity certificate, so you receive a genuine, natural Rudraksha.\n\n7 Mukhi Rudraksha Benefits (as per Vedic tradition)\n• Associated with Goddess Mahalakshmi, worn for prosperity and financial stability\n• Linked to Lord Shani (Saturn), worn for discipline, balance and steady progress\n• Worn by devotees and professionals seeking growth in career and business\n• Used for japa and meditation with the Mahalakshmi mantra\n\nWhy buy from Ved Vigyan\n• 100% natural Nepali Rudraksha, not dyed or artificial\n• Lab certificate of authenticity with every bead\n• Energized as per Vedic rituals\n• Usage guide included\n\nHow to wear 7 Mukhi Rudraksha\nWear it on a red or yellow thread, or in a silver or gold cap. Begin on a Monday or Friday after a bath, with a prayer or the Om Namah Shivaya or Mahalakshmi mantra. Keep it clean and avoid wearing it in unclean conditions.\n\nWho can wear it?\nAnyone can wear a 7 Mukhi Rudraksha, including men, women and professionals, with faith and devotion.\n\nNote: Rudraksha is a natural product, so size, colour and line pattern may vary slightly between beads. Benefits are based on tradition and personal faith.",
     "bullets": [
@@ -1820,7 +1825,7 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/original-7-mukhi-rudraksha-sapta-mukhi-nepali-lab-tested-certified",
     "inStock": true,
     "createdAt": "2026-10-29T15:12:05.063Z",
-    "updatedAt": "2026-12-21T13:28:29.341Z"
+    "updatedAt": "2026-12-24T10:29:54.638Z"
   },
   {
     "id": "vv_p48",
