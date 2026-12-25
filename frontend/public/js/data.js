@@ -525,9 +525,11 @@ window.VED_VIGYAN_DATA = {
       "/product/Ved vigyan products/7 Mukhi Rudraksh/4-beej-mantra.jpg",
       "/product/Ved vigyan products/7 Mukhi Rudraksh/5-deity-planet.jpg",
       "/product/Ved vigyan products/7 Mukhi Rudraksh/6-rashi-zodiac.jpg",
-      "/product/Ved vigyan products/7 Mukhi Rudraksh/7-certificate.webp"
+      "/product/Ved vigyan products/7 Mukhi Rudraksh/7-certificate.webp",
+      "/public/images/products/7-mukhi-rudraksh/8.webp",
+      "/public/images/products/7-mukhi-rudraksh/9.webp"
     ],
-    "certificate": "/product/Ved vigyan products/7 Mukhi Rudraksh/7-certificate.webp",
+    "certificate": "/public/images/products/7-mukhi-rudraksh/9.webp",
     "short": "Authentic 7 Mukhi Rudraksha for abundance, career growth, and stability.",
     "description": "7 Mukhi Rudraksha (Sapta Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -540,7 +542,9 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/7-mukhi-rudraksh",
     "discountPercent": 33,
     "originalPrice": 1491,
-    "rating": 4.6
+    "rating": 4.6,
+    "inStock": true,
+    "updatedAt": "2026-12-25T15:01:15.718Z"
   },
   {
     "id": "vv_p14",
