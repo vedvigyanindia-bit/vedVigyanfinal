@@ -1569,9 +1569,11 @@
     "images": [
       "/product/Ved vigyan products/Tulsi Jap Mala/1.webp",
       "/product/Ved vigyan products/Tulsi Jap Mala/2.webp",
-      "/product/Ved vigyan products/Tulsi Jap Mala/3.webp"
+      "/product/Ved vigyan products/Tulsi Jap Mala/3.webp",
+      "/public/images/products/tulsi-jap-mala/4.webp",
+      "/public/images/products/tulsi-jap-mala/5.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Tulsi Jap Mala/3.webp",
+    "certificate": "/public/images/products/tulsi-jap-mala/5.webp",
     "short": "Pure sacred Tulsi wood jaap mala for Vishnu bhakti, peace & daily chanting.",
     "description": "Original Tulsi Jaap Mala is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1584,7 +1586,9 @@
     "url": "/products/tulsi-jap-mala",
     "discountPercent": 22,
     "originalPrice": 1153,
-    "rating": 4.2
+    "rating": 4.2,
+    "inStock": true,
+    "updatedAt": "2026-12-25T15:04:52.576Z"
   },
   {
     "id": "vv_p42",
