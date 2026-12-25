@@ -815,9 +815,11 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/4-money-magnet/5.webp",
       "/public/images/products/4-money-magnet/6.webp",
       "/public/images/products/4-money-magnet/7.webp",
-      "/public/images/products/4-money-magnet/8.webp"
+      "/public/images/products/4-money-magnet/8.webp",
+      "/public/images/products/4-money-magnet/9.webp",
+      "/public/images/products/4-money-magnet/10.webp"
     ],
-    "certificate": "/public/images/products/4-money-magnet/8.webp",
+    "certificate": "/public/images/products/4-money-magnet/10.webp",
     "short": "Attract wealth, prosperity, and financial growth with natural pyrite & citrine.",
     "description": "Money Magnet Bracelet (Pyrite & Citrine) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -832,7 +834,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 1092,
     "rating": 4.9,
     "inStock": true,
-    "updatedAt": "2026-12-25T06:31:53.032Z"
+    "updatedAt": "2026-12-25T15:02:12.569Z"
   },
   {
     "id": "vv_p21",
