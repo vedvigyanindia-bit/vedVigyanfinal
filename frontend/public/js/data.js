@@ -1306,9 +1306,11 @@ window.VED_VIGYAN_DATA = {
     "images": [
       "/product/Ved vigyan products/Piride Braclet/1.webp",
       "/product/Ved vigyan products/Piride Braclet/2.webp",
-      "/product/Ved vigyan products/Piride Braclet/3.webp"
+      "/product/Ved vigyan products/Piride Braclet/3.webp",
+      "/public/images/products/piride-braclet/4.webp",
+      "/public/images/products/piride-braclet/5.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Piride Braclet/3.webp",
+    "certificate": "/public/images/products/piride-braclet/5.webp",
     "short": "Natural Pyrite (Fool's Gold) crystal bracelet for money magnet & career luck.",
     "description": "Natural Pyrite Wealth Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1321,7 +1323,9 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/piride-braclet",
     "discountPercent": 28,
     "originalPrice": 971,
-    "rating": 4.5
+    "rating": 4.5,
+    "inStock": true,
+    "updatedAt": "2026-12-25T15:03:23.744Z"
   },
   {
     "id": "vv_p33",
