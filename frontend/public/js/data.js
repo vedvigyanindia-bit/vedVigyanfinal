@@ -2369,9 +2369,11 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/2.webp",
       "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/3.webp",
       "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/4.webp",
-      "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/5.webp"
+      "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/5.webp",
+      "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/6.webp",
+      "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/7.webp"
     ],
-    "certificate": "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/5.webp",
+    "certificate": "/public/images/products/rudraksha-mala-rudraksha-braclet-combo-100-successful/7.webp",
     "short": "Experience the divine energy of Rudraksha with a combination of spiritual connection, inner peace and positive living.",
     "description": "Rudraksha Mala + Rudraksha Bracelet Combo – A Perfect Blend of Spirituality and Tradition\n\nBring the timeless spiritual significance of Rudraksha into your everyday life with the Rudraksha Mala and Rudraksha Bracelet Combo from Ved Vigyan.\n\nRudraksha has been deeply respected in Indian spiritual traditions and is associated with Lord Shiva. It is traditionally believed to encourage inner peace, mental clarity, spiritual awareness and a balanced lifestyle.\n\nSignificance of Rudraksha Mala:\n\nThe Rudraksha Mala is traditionally used for meditation, mantra chanting and spiritual practices. It helps create a dedicated space for prayer, mindfulness and connecting with your spiritual side.\n\nSignificance of Rudraksha Bracelet:\n\nThe Rudraksha Bracelet combines traditional spiritual significance with everyday convenience. It can be worn regularly as a reminder of faith, positivity and spiritual discipline.\n\nWhy Choose This Combo?\n\nTwo complementary Rudraksha accessories in one combo.\n\nSuitable for daily wear and spiritual practices.\n\nInspired by traditional Vedic beliefs.\n\nA thoughtful spiritual gift for loved ones.\n\nCombines traditional elegance with everyday usability.\n\nHow to Use:\n\nWear the Rudraksha Bracelet comfortably on your wrist. Use the Rudraksha Mala during meditation, prayer or mantra chanting. Keep both products clean and handle them with care.\n\nBring home the spiritual essence of Rudraksha with Ved Vigyan and make spirituality a meaningful part of your everyday routine.",
     "bullets": [
@@ -2387,7 +2389,8 @@ window.VED_VIGYAN_DATA = {
     "seoDescription": "Shop original Rudraksha mala + Rudraksha Braclet Combo | 100% Successful online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/rudraksha-mala-rudraksha-braclet-combo-100-successful",
     "inStock": true,
-    "createdAt": "2026-12-25T06:52:34.883Z"
+    "createdAt": "2026-12-25T06:52:34.883Z",
+    "updatedAt": "2026-12-25T15:07:27.471Z"
   }
 ]
 };
