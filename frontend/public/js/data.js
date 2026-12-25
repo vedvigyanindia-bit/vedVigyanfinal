@@ -695,15 +695,17 @@ window.VED_VIGYAN_DATA = {
     "imageAlt": "Evil Eye Protection Pendant - Authentic Ved Vigyan Original Product",
     "images": [
       "/product/Ved vigyan products/Evil Eye Pendant/1.webp",
-      "/product/Ved vigyan products/Evil Eye Pendant/2.webp",
+      "/public/images/products/evil-eye-pendant/2.webp",
       "/public/images/products/evil-eye-pendant/3.webp",
       "/public/images/products/evil-eye-pendant/4.webp",
       "/public/images/products/evil-eye-pendant/5.webp",
-      "/public/images/products/evil-eye-pendant/6.webp"
+      "/public/images/products/evil-eye-pendant/6.webp",
+      "/public/images/products/evil-eye-pendant/7.webp",
+      "/public/images/products/evil-eye-pendant/8.webp"
     ],
-    "certificate": "/public/images/products/evil-eye-pendant/6.webp",
+    "certificate": "/public/images/products/evil-eye-pendant/8.webp",
     "short": "Carry a timeless symbol of positivity and mindful living with the Evil Eye Protection Pendant from Ved Vigyan.",
-    "description": "Carry a timeless symbol of positivity and mindful living with the Evil Eye Protection Pendant from Ved Vigyan. Inspired by traditions found across many cultures, the Evil Eye symbol is widely believed to help ward off negative intentions and encourage positive energy. Crafted with premium materials and carefully selected for quality, this pendant is suitable for everyday wear and complements both casual and traditional outfits.",
+    "description": "Carry a timeless symbol of positivity and mindful living with the Evil Eye Protection Pendant from Ved Vigyan. Inspired by traditions found across many cultures, the Evil Eye symbol is widely believed to help ward off negative intentions and encourage positive energy. \n\nCrafted with premium materials and carefully selected for quality, this pendant is suitable for everyday wear and complements both casual and traditional outfits.",
     "bullets": [
       "🧿 Premium Evil Eye Protection Pendant",
       "✅ Lab Certified Quality",
@@ -745,7 +747,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 896,
     "rating": 4.7,
     "inStock": true,
-    "updatedAt": "2026-12-25T10:14:44.692Z"
+    "updatedAt": "2026-12-25T10:32:52.903Z"
   },
   {
     "id": "vv_p19",
