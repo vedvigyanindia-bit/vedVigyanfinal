@@ -775,20 +775,19 @@ window.VED_VIGYAN_DATA = {
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/4. Money Magnet/1.webp",
+    "image": "/public/images/products/4-money-magnet/1.webp",
     "imageAlt": "Money Magnet Bracelet (Pyrite & Citrine) - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/4. Money Magnet/1.webp",
-      "/product/Ved vigyan products/4. Money Magnet/2.webp",
-      "/product/Ved vigyan products/4. Money Magnet/3-significance.jpg",
-      "/product/Ved vigyan products/4. Money Magnet/4-benefits.jpg",
-      "/product/Ved vigyan products/4. Money Magnet/5-powers.jpg",
-      "/product/Ved vigyan products/4. Money Magnet/6-lifestyle-woman.jpg",
-      "/product/Ved vigyan products/4. Money Magnet/7-lifestyle-man.jpg",
-      "/product/Ved vigyan products/4. Money Magnet/8-testimonials.jpg",
-      "/product/Ved vigyan products/4. Money Magnet/9-certificate.webp"
+      "/public/images/products/4-money-magnet/1.webp",
+      "/public/images/products/4-money-magnet/2.webp",
+      "/public/images/products/4-money-magnet/3.webp",
+      "/public/images/products/4-money-magnet/4.webp",
+      "/public/images/products/4-money-magnet/5.webp",
+      "/public/images/products/4-money-magnet/6.webp",
+      "/public/images/products/4-money-magnet/7.webp",
+      "/public/images/products/4-money-magnet/8.webp"
     ],
-    "certificate": "/product/Ved vigyan products/4. Money Magnet/9-certificate.webp",
+    "certificate": "/public/images/products/4-money-magnet/8.webp",
     "short": "Attract wealth, prosperity, and financial growth with natural pyrite & citrine.",
     "description": "Money Magnet Bracelet (Pyrite & Citrine) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -801,7 +800,9 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/4-money-magnet",
     "discountPercent": 36,
     "originalPrice": 1092,
-    "rating": 4.9
+    "rating": 4.9,
+    "inStock": true,
+    "updatedAt": "2026-12-25T06:31:53.032Z"
   },
   {
     "id": "vv_p21",
