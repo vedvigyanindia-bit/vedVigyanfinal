@@ -93,9 +93,11 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/10-mukhi-rudraksh/7.webp",
       "/public/images/products/10-mukhi-rudraksh/8.webp",
       "/public/images/products/10-mukhi-rudraksh/9.webp",
-      "/public/images/products/10-mukhi-rudraksh/10.webp"
+      "/public/images/products/10-mukhi-rudraksh/10.webp",
+      "/public/images/products/10-mukhi-rudraksh/11.webp",
+      "/public/images/products/10-mukhi-rudraksh/12.webp"
     ],
-    "certificate": "/public/images/products/10-mukhi-rudraksh/10.webp",
+    "certificate": "/public/images/products/10-mukhi-rudraksh/12.webp",
     "short": "Authentic 10 Mukhi Rudraksha for divine protection from negative energies & peace.",
     "description": "10 Mukhi Rudraksha (Dasha Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -110,7 +112,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 3657,
     "rating": 4.2,
     "inStock": true,
-    "updatedAt": "2026-12-24T08:08:05.420Z"
+    "updatedAt": "2026-12-25T14:59:29.484Z"
   },
   {
     "id": "vv_p02",
