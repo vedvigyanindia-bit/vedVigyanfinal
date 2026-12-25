@@ -264,14 +264,17 @@
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/5 Mukhi Nepali/1.webp",
+    "image": "/public/images/products/5-mukhi-nepali/1.webp",
     "imageAlt": "5 Mukhi Nepali Rudraksha - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/5 Mukhi Nepali/1.webp",
-      "/product/Ved vigyan products/5 Mukhi Nepali/2.webp",
-      "/product/Ved vigyan products/5 Mukhi Nepali/3.webp"
+      "/public/images/products/5-mukhi-nepali/1.webp",
+      "/public/images/products/5-mukhi-nepali/2.webp",
+      "/public/images/products/5-mukhi-nepali/3.webp",
+      "/public/images/products/5-mukhi-nepali/4.webp",
+      "/public/images/products/5-mukhi-nepali/5.webp",
+      "/public/images/products/5-mukhi-nepali/6.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Nepali/3.webp",
+    "certificate": "/public/images/products/5-mukhi-nepali/6.webp",
     "short": "Premium 5 Mukhi Nepali Rudraksha bead for health, focus, and daily protection.",
     "description": "5 Mukhi Nepali Rudraksha is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -284,7 +287,9 @@
     "url": "/products/5-mukhi-nepali",
     "discountPercent": 21,
     "originalPrice": 758,
-    "rating": 4.5
+    "rating": 4.5,
+    "inStock": true,
+    "updatedAt": "2026-12-25T09:27:29.436Z"
   },
   {
     "id": "vv_p09",
