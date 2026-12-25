@@ -1568,9 +1568,11 @@ window.VED_VIGYAN_DATA = {
     "images": [
       "/product/Ved vigyan products/Tiger Eye Loose Big/1.webp",
       "/product/Ved vigyan products/Tiger Eye Loose Big/2.webp",
-      "/public/images/products/tiger-eye-loose-big/3.jpg"
+      "/public/images/products/tiger-eye-loose-big/3.jpg",
+      "/public/images/products/tiger-eye-loose-big/4.webp",
+      "/public/images/products/tiger-eye-loose-big/5.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Rudraksh/3.webp",
+    "certificate": "/public/images/products/tiger-eye-loose-big/5.webp",
     "short": "Natural Tiger Eye gemstone bracelet for courage, grounding & shielding negative energy.",
     "description": "Natural Tiger Eye Protection Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1585,7 +1587,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 1013,
     "rating": 4.8,
     "inStock": true,
-    "updatedAt": "2026-10-29T06:03:21.286Z"
+    "updatedAt": "2026-12-25T15:04:32.227Z"
   },
   {
     "id": "vv_p40",
