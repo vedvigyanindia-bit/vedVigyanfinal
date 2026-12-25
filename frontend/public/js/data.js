@@ -885,13 +885,13 @@ window.VED_VIGYAN_DATA = {
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/Karka (कर्क – Cancer) Braclet/1.webp",
+    "image": "/product/Ved vigyan products/Karka (कर्क – Cancer) Braclet/2.webp",
     "imageAlt": "Karka (कर्क – Cancer) Rashi Bracelet - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/Karka (कर्क – Cancer) Braclet/1.webp",
-      "/product/Ved vigyan products/Karka (कर्क – Cancer) Braclet/2.webp"
+      "/product/Ved vigyan products/Karka (कर्क – Cancer) Braclet/2.webp",
+      "/public/images/products/karka-cancer-braclet/2.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Rudraksh/3.webp",
+    "certificate": "/public/images/products/karka-cancer-braclet/2.webp",
     "short": "Tailored Rashi gemstone bracelet for Karka (Cancer) zodiac emotional balance & peace.",
     "description": "Karka (कर्क – Cancer) Rashi Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -907,7 +907,9 @@ window.VED_VIGYAN_DATA = {
     ],
     "discountPercent": 34,
     "originalPrice": 1059,
-    "rating": 4.8
+    "rating": 4.8,
+    "inStock": true,
+    "updatedAt": "2026-12-25T06:33:14.472Z"
   },
   {
     "id": "vv_p24",
