@@ -573,14 +573,14 @@
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/1.webp",
+    "image": "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/2.webp",
     "imageAlt": "Dhanu (धनु – Sagittarius) Rashi Bracelet - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/1.webp",
       "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/2.webp",
-      "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/3.webp"
+      "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/3.webp",
+      "/public/images/products/dhanu-sagittarius-braclet/3.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Dhanu (धनु – Sagittarius) Braclet/3.webp",
+    "certificate": "/public/images/products/dhanu-sagittarius-braclet/3.webp",
     "short": "Tailored Rashi gemstone bracelet for Dhanu (Sagittarius) zodiac luck & focus.",
     "description": "Dhanu (धनु – Sagittarius) Rashi Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -596,7 +596,9 @@
     ],
     "discountPercent": 38,
     "originalPrice": 1127,
-    "rating": 4.2
+    "rating": 4.2,
+    "inStock": true,
+    "updatedAt": "2026-12-25T06:34:54.774Z"
   },
   {
     "id": "vv_p18",
