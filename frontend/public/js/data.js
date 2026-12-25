@@ -169,9 +169,11 @@ window.VED_VIGYAN_DATA = {
     "images": [
       "/product/Ved vigyan products/12 Mukhi Rudraksh/1.webp",
       "/product/Ved vigyan products/12 Mukhi Rudraksh/2.webp",
-      "/product/Ved vigyan products/12 Mukhi Rudraksh/3.webp"
+      "/product/Ved vigyan products/12 Mukhi Rudraksh/3.webp",
+      "/public/images/products/12-mukhi-rudraksh/4.webp",
+      "/public/images/products/12-mukhi-rudraksh/5.webp"
     ],
-    "certificate": "/product/Ved vigyan products/12 Mukhi Rudraksh/3.webp",
+    "certificate": "/public/images/products/12-mukhi-rudraksh/5.webp",
     "short": "Authentic 12 Mukhi Rudraksha (Surya Rudraksha) for leadership, radiant aura, and vitality.",
     "description": "12 Mukhi Rudraksha (Dwadasha Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -186,7 +188,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 12000,
     "rating": 4.4,
     "inStock": true,
-    "updatedAt": "2026-12-21T13:31:11.474Z"
+    "updatedAt": "2026-12-25T15:00:06.279Z"
   },
   {
     "id": "vv_p04",
