@@ -446,9 +446,11 @@ window.VED_VIGYAN_DATA = {
     "images": [
       "/product/Ved vigyan products/7 Chakra Braclet/1.webp",
       "/product/Ved vigyan products/7 Chakra Braclet/2.webp",
-      "/product/Ved vigyan products/7 Chakra Braclet/3.webp"
+      "/product/Ved vigyan products/7 Chakra Braclet/3.webp",
+      "/public/images/products/7-chakra-braclet/4.webp",
+      "/public/images/products/7-chakra-braclet/5.webp"
     ],
-    "certificate": "/product/Ved vigyan products/7 Chakra Braclet/3.webp",
+    "certificate": "/public/images/products/7-chakra-braclet/5.webp",
     "short": "Natural 7 Chakra gemstone bracelet for energy alignment and inner peace.",
     "description": "7 Chakra Healing Crystal Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -461,7 +463,9 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/7-chakra-braclet",
     "discountPercent": 19,
     "originalPrice": 863,
-    "rating": 4.4
+    "rating": 4.4,
+    "inStock": true,
+    "updatedAt": "2026-12-25T09:28:03.515Z"
   },
   {
     "id": "vv_p12",
