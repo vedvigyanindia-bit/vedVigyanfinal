@@ -988,14 +988,14 @@ window.VED_VIGYAN_DATA = {
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/1.webp",
+    "image": "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/2.webp",
     "imageAlt": "Kumbh (कुंभ – Aquarius) Rashi Bracelet - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/1.webp",
       "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/2.webp",
-      "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/3.webp"
+      "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/3.webp",
+      "/public/images/products/kumbh-aquarius-braclet/3.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Kumbh (कुंभ – Aquarius) Braclet/3.webp",
+    "certificate": "/public/images/products/kumbh-aquarius-braclet/3.webp",
     "short": "Tailored Rashi gemstone bracelet for Kumbh (Aquarius) zodiac focus & success.",
     "description": "Kumbh (कुंभ – Aquarius) Rashi Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1011,7 +1011,9 @@ window.VED_VIGYAN_DATA = {
     ],
     "discountPercent": 32,
     "originalPrice": 1028,
-    "rating": 4.7
+    "rating": 4.7,
+    "inStock": true,
+    "updatedAt": "2026-12-25T06:34:00.215Z"
   },
   {
     "id": "vv_p27",
