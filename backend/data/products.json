@@ -1391,9 +1391,12 @@
     "images": [
       "/product/Ved vigyan products/Silver Cap Karungali Mala/1.webp",
       "/product/Ved vigyan products/Silver Cap Karungali Mala/2.webp",
-      "/product/Ved vigyan products/Silver Cap Karungali Mala/3.webp"
+      "/product/Ved vigyan products/Silver Cap Karungali Mala/3.webp",
+      "/public/images/products/silver-cap-karungali-mala/4.webp",
+      "/public/images/products/silver-cap-karungali-mala/5.webp",
+      "/public/images/products/silver-cap-karungali-mala/6.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Silver Cap Karungali Mala/3.webp",
+    "certificate": "/public/images/products/silver-cap-karungali-mala/6.webp",
     "short": "Authentic Karungali Ebony Wood Mala with pure silver caps for spiritual protection, inner peace & positive energy.",
     "description": "Silver Cap Original Karungali Mala is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1408,7 +1411,7 @@
     "originalPrice": 1800,
     "rating": 4.9,
     "inStock": true,
-    "updatedAt": "2026-12-21T13:26:41.409Z"
+    "updatedAt": "2026-12-25T15:04:15.914Z"
   },
   {
     "id": "vv_p37",
