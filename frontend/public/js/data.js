@@ -852,10 +852,10 @@ window.VED_VIGYAN_DATA = {
     "images": [
       "/product/Ved vigyan products/Gold Rudraksh Bracelet/1.webp",
       "/product/Ved vigyan products/Gold Rudraksh Bracelet/2.webp",
-      "/public/images/products/gold-rudraksh-bracelet/3.webp",
-      "/public/images/products/gold-rudraksh-bracelet/4.webp"
+      "/public/images/products/gold-rudraksh-bracelet/4.webp",
+      "/public/images/products/gold-rudraksh-bracelet/4-1798210956490.webp"
     ],
-    "certificate": "/public/images/products/gold-rudraksh-bracelet/4.webp",
+    "certificate": "/public/images/products/gold-rudraksh-bracelet/4-1798210956490.webp",
     "short": "Premium Rudraksha bracelet with elegant gold-tone capping for spiritual luxury.",
     "description": "Gold Capped Rudraksha Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -870,7 +870,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 1500,
     "rating": 4.6,
     "inStock": true,
-    "updatedAt": "2026-12-25T09:28:46.220Z"
+    "updatedAt": "2026-12-25T15:02:36.490Z"
   },
   {
     "id": "vv_p22",
