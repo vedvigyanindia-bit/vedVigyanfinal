@@ -407,7 +407,7 @@
     "category": "gemstone-tree",
     "slug": "7-chakra-tree",
     "name": "7 Chakra Crystal Gemstone Tree",
-    "price": 999,
+    "price": 970,
     "tags": [
       "gemstone-tree",
       "authentic",
@@ -417,9 +417,11 @@
     "imageAlt": "7 Chakra Crystal Gemstone Tree - Authentic Ved Vigyan Original Product",
     "images": [
       "/product/Ved vigyan products/7 Chakra Tree/1.webp",
-      "/product/Ved vigyan products/7 Chakra Tree/2.webp"
+      "/product/Ved vigyan products/7 Chakra Tree/2.webp",
+      "/public/images/products/7-chakra-tree/3.webp",
+      "/public/images/products/7-chakra-tree/4.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Rudraksh/3.webp",
+    "certificate": "/public/images/products/7-chakra-tree/4.webp",
     "short": "Handcrafted 7 Chakra crystal tree for positive home energy & Vastu harmony.",
     "description": "7 Chakra Crystal Gemstone Tree is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -430,9 +432,11 @@
     "seoTitle": "7 Chakra Crystal Gemstone Tree - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original 7 Chakra Crystal Gemstone Tree online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/7-chakra-tree",
-    "discountPercent": 26,
-    "originalPrice": 1350,
-    "rating": 4.9
+    "discountPercent": 46,
+    "originalPrice": 1800,
+    "rating": 4.9,
+    "inStock": true,
+    "updatedAt": "2026-12-26T04:22:22.988Z"
   },
   {
     "id": "vv_p13",
