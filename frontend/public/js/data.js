@@ -1218,7 +1218,6 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/2.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/3.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/4.webp",
-      "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/5.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/6.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/7.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/8.webp",
@@ -1226,6 +1225,7 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/10.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/11.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/12.webp",
+      "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/12-1798258451059.webp",
       "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/13.webp"
     ],
     "certificate": "/public/images/products/5-mukhi-nepali-rudraksha-mala-108-beads/13.webp",
@@ -1287,11 +1287,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "5 Mukhi Nepali Rudraksha Mala 108 Beads | DRGTL Certified – Ved Vigyan - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original 5 Mukhi Nepali Rudraksha Mala 108 Beads | DRGTL Certified – Ved Vigyan online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/5-mukhi-nepali-rudraksha-mala-108-beads",
-    "discountPercent": 58,
-    "originalPrice": 2265,
+    "discountPercent": 62,
+    "originalPrice": 2500,
     "rating": 4.8,
     "inStock": true,
-    "updatedAt": "2026-12-26T04:08:33.698Z"
+    "updatedAt": "2026-12-26T04:14:11.059Z"
   },
   {
     "id": "vv_p32",
