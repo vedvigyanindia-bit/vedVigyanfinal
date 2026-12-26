@@ -1416,9 +1416,14 @@ window.VED_VIGYAN_DATA = {
     "images": [
       "/product/Ved vigyan products/Rudraksh Jap Mala/1.webp",
       "/product/Ved vigyan products/Rudraksh Jap Mala/2.webp",
-      "/product/Ved vigyan products/Rudraksh Jap Mala/asli-brand-comparison.jpg"
+      "/product/Ved vigyan products/Rudraksh Jap Mala/asli-brand-comparison.jpg",
+      "/public/images/products/rudraksh-jap-mala/4.webp",
+      "/public/images/products/rudraksh-jap-mala/5.webp",
+      "/public/images/products/rudraksh-jap-mala/6.webp",
+      "/public/images/products/rudraksh-jap-mala/7.webp",
+      "/public/images/products/rudraksh-jap-mala/8.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Rudraksh Jap Mala/asli-brand-comparison.jpg",
+    "certificate": "/public/images/products/rudraksh-jap-mala/8.webp",
     "short": "Traditional 108 bead Rudraksha jaap mala for daily chanting, meditation & sadhana.",
     "description": "The Original Rudraksha Jaap Mala (108 Beads) is handcrafted from authentic Rudraksha beads selected for purity, texture, and spiritual energy. Ideal for daily mantra chanting, meditation, and spiritual sadhana.",
     "bullets": [
@@ -1447,7 +1452,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 1899,
     "rating": 4.4,
     "inStock": true,
-    "updatedAt": "2026-11-14T15:40:32.092Z"
+    "updatedAt": "2026-12-26T04:09:25.849Z"
   },
   {
     "id": "vv_p36",
