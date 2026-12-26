@@ -576,9 +576,11 @@
       "/product/Ved vigyan products/Amethyst Bracelet/1.webp",
       "/product/Ved vigyan products/Amethyst Bracelet/2.webp",
       "/product/Ved vigyan products/Amethyst Bracelet/3.webp",
-      "/product/Ved vigyan products/Amethyst Bracelet/Amethyst Bracelet (2).webp"
+      "/product/Ved vigyan products/Amethyst Bracelet/Amethyst Bracelet (2).webp",
+      "/public/images/products/amethyst-bracelet/5.webp",
+      "/public/images/products/amethyst-bracelet/6.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Amethyst Bracelet/3.webp",
+    "certificate": "/public/images/products/amethyst-bracelet/6.webp",
     "short": "Natural Amethyst crystal bracelet for stress relief, deep calm, and intuition.",
     "description": "Natural Amethyst Healing Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -591,7 +593,9 @@
     "url": "/products/amethyst-bracelet",
     "discountPercent": 31,
     "originalPrice": 1013,
-    "rating": 4.5
+    "rating": 4.5,
+    "inStock": true,
+    "updatedAt": "2026-12-26T06:05:08.869Z"
   },
   {
     "id": "vv_p17",
