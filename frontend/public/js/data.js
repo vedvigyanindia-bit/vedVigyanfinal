@@ -767,7 +767,7 @@ window.VED_VIGYAN_DATA = {
     "category": "rudraksha",
     "slug": "ganesh-rudraksh",
     "name": "Original Ganesh Rudraksha",
-    "price": 5999,
+    "price": 3800,
     "tags": [
       "rudraksha",
       "authentic",
@@ -777,9 +777,11 @@ window.VED_VIGYAN_DATA = {
     "imageAlt": "Original Ganesh Rudraksha - Authentic Ved Vigyan Original Product",
     "images": [
       "/product/Ved vigyan products/Ganesh Rudraksh/1.webp",
-      "/product/Ved vigyan products/Ganesh Rudraksh/2.webp"
+      "/product/Ved vigyan products/Ganesh Rudraksh/2.webp",
+      "/public/images/products/ganesh-rudraksh/3.webp",
+      "/public/images/products/ganesh-rudraksh/4.webp"
     ],
-    "certificate": "/product/Ved vigyan products/5 Mukhi Rudraksh/3.webp",
+    "certificate": "/public/images/products/ganesh-rudraksh/4.webp",
     "short": "Authentic Ganesh Rudraksha bead with natural trunk formation for success & wisdom.",
     "description": "Original Ganesh Rudraksha is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -790,9 +792,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "Original Ganesh Rudraksha - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original Original Ganesh Rudraksha online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/ganesh-rudraksh",
-    "discountPercent": 29,
-    "originalPrice": 8449,
-    "rating": 4.4
+    "discountPercent": 73,
+    "originalPrice": 14000,
+    "rating": 4.4,
+    "inStock": true,
+    "updatedAt": "2026-12-26T04:21:21.483Z"
   },
   {
     "id": "vv_p20",
