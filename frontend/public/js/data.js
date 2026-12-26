@@ -2209,9 +2209,11 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/2.webp",
       "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/3.webp",
       "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/4.webp",
-      "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/5.webp"
+      "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/5.webp",
+      "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/6.webp",
+      "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/7.webp"
     ],
-    "certificate": "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/5.webp",
+    "certificate": "/public/images/products/abhimantrit-7-mukhi-nepali-rudraksha/7.webp",
     "short": "Blessed with the divine energy of Lord Shani, bringing prosperity, stability, protection and spiritual growth.",
     "description": "Abhimantit 7 Mukhi Nepali Rudraksha – Divine Blessings for Prosperity & Protection\n\nThe 7 Mukhi Nepali Rudraksha is a sacred spiritual bead traditionally associated with Goddess Lakshmi, the goddess of wealth, prosperity and abundance. It is also associated with Lord Shani and is believed to help the wearer overcome financial challenges, negative influences and obstacles in life.\n\nOriginating from Nepal, this Rudraksha is valued for its natural structure, distinct seven faces (Mukhis) and spiritual significance.\n\nSPIRITUAL SIGNIFICANCE:\nThe 7 Mukhi Rudraksha is traditionally believed to invite prosperity, financial stability, peace and positive energy. It is also associated with spiritual balance and protection.\n\nKEY BENEFITS:\n• Traditionally associated with wealth and prosperity.\n• Believed to help overcome financial obstacles.\n• Promotes inner peace and emotional balance.\n• Supports spiritual growth and positive thinking.\n• Associated with protection from negative influences.\n\nWHY CHOOSE VED VIGYAN?\n• Carefully selected natural Rudraksha.\n• Authenticity and laboratory certification.\n• Traditionally energized through Vedic rituals.\n• Complete wearing and care guidance.\n\nHOW TO WEAR:\nWear the Rudraksha as a pendant or keep it close to your body. Traditionally, Monday or Saturday is considered suitable for wearing Rudraksha. Follow the recommended Vedic rituals before wearing.\n\nBring home the sacred 7 Mukhi Nepali Rudraksha from Ved Vigyan and embrace its timeless spiritual significance.",
     "bullets": [
@@ -2226,7 +2228,8 @@ window.VED_VIGYAN_DATA = {
     "seoDescription": "Shop original Abhimantrit 7 Mukhi Nepali Rudraksha online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/abhimantrit-7-mukhi-nepali-rudraksha",
     "inStock": true,
-    "createdAt": "2026-12-21T13:06:12.052Z"
+    "createdAt": "2026-12-21T13:06:12.052Z",
+    "updatedAt": "2026-12-26T04:14:46.157Z"
   },
   {
     "id": "vv_p56",
