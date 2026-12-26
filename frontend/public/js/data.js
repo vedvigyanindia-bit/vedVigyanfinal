@@ -2119,13 +2119,15 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/1.webp",
       "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/2.webp",
       "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/3.webp",
-      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/4.webp",
       "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/5.webp",
-      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/6.webp",
       "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/7.webp",
-      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/8.webp"
+      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/8.webp",
+      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/7-1798258575132.webp",
+      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/8-1798258575132.webp",
+      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/9.webp",
+      "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/10.webp"
     ],
-    "certificate": "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/8.webp",
+    "certificate": "/public/images/products/rudraksha-mala-for-men-original-natural-rudraksha-beads/10.webp",
     "short": "Experience divine energy, inner peace, and spiritual strength with an authentic Rudraksha Mala for Men.",
     "description": "Rudraksha Mala for Men – Natural Beads for Spiritual Wellness\n\nThe Rudraksha Mala for Men is a traditional spiritual accessory valued for its religious significance and association with Lord Shiva. Made from natural Rudraksha beads, this mala is suitable for men who wish to incorporate spirituality, meditation, and traditional practices into their daily lives.\n\nSpiritual Significance of Rudraksha Mala\n\nRudraksha holds a special place in Hindu traditions and is traditionally associated with Lord Shiva. It is commonly worn by devotees during prayers, meditation, and spiritual practices. Wearing a Rudraksha Mala is considered a symbol of devotion, discipline, and spiritual connection.\n\nWhy Choose a Rudraksha Mala for Men?\n\nTraditional Spiritual Value: Associated with Lord Shiva and ancient Vedic traditions.\n\nNatural Rudraksha Beads: Features naturally formed Rudraksha beads.\n\nMeditation and Prayer: Suitable for mantra chanting, meditation, and daily worship.\n\nDaily Spiritual Wear: Can be incorporated into everyday spiritual routines.\n\nTraditional Design: A timeless accessory for men who appreciate spiritual traditions.\n\nHow to Wear a Rudraksha Mala\n\nTraditionally, Rudraksha malas are worn after following customary purification and prayer rituals. They can also be used for mantra chanting and meditation. Follow the recommended care and wearing instructions to maintain the beads.\n\nWho Can Wear a Rudraksha Mala?\n\nMen interested in spirituality, meditation, traditional Hindu practices, and devotional worship may choose to wear a Rudraksha Mala. It is also a thoughtful spiritual gift for family members and loved ones.\n\nBuy Authentic Rudraksha Mala for Men from Ved Vigyan\n\nChoose Ved Vigyan for carefully selected Rudraksha products that honour traditional spiritual values. Every product is presented with attention to authenticity, quality, and customer guidance.\n\nBring home a Rudraksha Mala for Men and make it a meaningful part of your spiritual journey.",
     "bullets": [
@@ -2143,7 +2145,7 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/rudraksha-mala-for-men-original-natural-rudraksha-beads",
     "inStock": true,
     "createdAt": "2026-11-16T08:56:36.150Z",
-    "updatedAt": "2026-12-21T13:29:32.442Z"
+    "updatedAt": "2026-12-26T04:16:15.132Z"
   },
   {
     "id": "vv_p54",
