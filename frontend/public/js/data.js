@@ -1722,9 +1722,11 @@ window.VED_VIGYAN_DATA = {
       "/product/Ved vigyan products/Vrishabh (वृषभ – Taurus) Braclet/1.webp",
       "/product/Ved vigyan products/Vrishabh (वृषभ – Taurus) Braclet/2.webp",
       "/product/Ved vigyan products/Vrishabh (वृषभ – Taurus) Braclet/3.webp",
-      "/product/Ved vigyan products/Vrishabh (वृषभ – Taurus) Braclet/vrisab rashi braclet.webp"
+      "/product/Ved vigyan products/Vrishabh (वृषभ – Taurus) Braclet/vrisab rashi braclet.webp",
+      "/public/images/products/vrishabh-taurus-braclet/5.webp",
+      "/public/images/products/vrishabh-taurus-braclet/6.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Vrishabh (वृषभ – Taurus) Braclet/3.webp",
+    "certificate": "/public/images/products/vrishabh-taurus-braclet/6.webp",
     "short": "Tailored Rashi gemstone bracelet for Vrishabh (Taurus) zodiac stability & luxury.",
     "description": "Vrishabh (वृषभ – Taurus) Rashi Bracelet is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1740,7 +1742,9 @@ window.VED_VIGYAN_DATA = {
     ],
     "discountPercent": 36,
     "originalPrice": 1092,
-    "rating": 4.4
+    "rating": 4.4,
+    "inStock": true,
+    "updatedAt": "2026-12-26T04:19:56.354Z"
   },
   {
     "id": "vv_p44",
