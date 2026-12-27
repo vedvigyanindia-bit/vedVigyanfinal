@@ -1993,9 +1993,10 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/3.jpg",
       "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/4.webp",
       "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/5.webp",
-      "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/6.webp"
+      "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/6.webp",
+      "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/7.webp"
     ],
-    "certificate": "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/6.webp",
+    "certificate": "/public/images/products/5-mukhi-rudraksha-kantha-mala-54-1-beads/7.webp",
     "short": "This Rudraksha kantha mala is made from natural 5 Mukhi Rudraksha beads",
     "description": "Discover the traditional significance of the 5 Mukhi Rudraksha Kantha Mala from Ved Vigyan. Featuring textured Rudraksha beads, red thread detailing and a yellow tassel, this mala reflects the rich heritage of Indian spiritual traditions. The five-faced Rudraksha is traditionally associated with Lord Shiva and is commonly used during prayer, meditation and mantra chanting. Incorporate this spiritual accessory into your personal devotional practice or gift it to someone who appreciates traditional spiritual items. Care Instructions: Keep dry, avoid harsh chemicals and perfumes, and store in a clean, dry place.",
     "bullets": [
@@ -2008,7 +2009,7 @@ window.VED_VIGYAN_DATA = {
     "url": "/products/5-mukhi-rudraksha-kantha-mala-54-1-beads",
     "inStock": true,
     "createdAt": "2026-11-09T15:23:40.149Z",
-    "updatedAt": "2026-12-26T04:18:05.920Z"
+    "updatedAt": "2026-12-27T05:24:30.363Z"
   },
   {
     "id": "vv_p50",
