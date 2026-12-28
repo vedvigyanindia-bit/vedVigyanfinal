@@ -610,10 +610,9 @@ window.VED_VIGYAN_DATA = {
       "/public/images/products/9-mukhi-rudraksh/5.webp",
       "/public/images/products/9-mukhi-rudraksh/6.webp",
       "/public/images/products/9-mukhi-rudraksh/7.webp",
-      "/public/images/products/9-mukhi-rudraksh/8.webp",
-      "/public/images/products/9-mukhi-rudraksh/9.webp"
+      "/public/images/products/9-mukhi-rudraksh/8.webp"
     ],
-    "certificate": "/public/images/products/9-mukhi-rudraksh/9.webp",
+    "certificate": "/public/images/products/9-mukhi-rudraksh/8.webp",
     "short": "Authentic 9 Mukhi Rudraksha for spiritual power, fearlessness, and Goddess Durga protection.",
     "description": "9 Mukhi Rudraksh (Nava Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -628,7 +627,7 @@ window.VED_VIGYAN_DATA = {
     "originalPrice": 5000,
     "rating": 4.8,
     "inStock": true,
-    "updatedAt": "2026-12-25T15:01:35.986Z"
+    "updatedAt": "2026-12-28T06:15:21.687Z"
   },
   {
     "id": "vv_p16",
