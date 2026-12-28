@@ -121,6 +121,11 @@ function getOrderConfirmationHtml(order) {
  * Sends order confirmation email via Gmail SMTP.
  */
 async function sendOrderConfirmation(order) {
+  if (!order.email) {
+    console.log(`[Email Service] (Skipped) No customer email provided for Order ID: ${order.orderId}`);
+    return;
+  }
+
   const client = getTransporter();
   if (!client) {
     console.log(`[Email Service] (Skipped) EMAIL_PASS not set. Cannot send confirmation email to ${order.email}`);

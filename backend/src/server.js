@@ -231,14 +231,13 @@ async function handleCreateRazorpayOrder(req, res) {
     if (
       !customer.name ||
       !customer.phone ||
-      !customer.email ||
       !customer.address ||
       !customer.city ||
       !customer.state ||
       !customer.pincode
     ) {
       console.warn(`[Payment Warning] Order creation failed: Missing customer details`);
-      sendJson(res, 400, { error: "Full name, phone, email, address, city, state, and pincode are required" });
+      sendJson(res, 400, { error: "Full name, phone, address, city, state, and pincode are required" });
       return;
     }
 
@@ -282,14 +281,13 @@ async function handleVerifyRazorpayPayment(req, res) {
     if (
       !customer.name ||
       !customer.phone ||
-      !customer.email ||
       !customer.address ||
       !customer.city ||
       !customer.state ||
       !customer.pincode
     ) {
       console.warn(`[Payment Warning] Verification failed: Missing customer details`);
-      sendJson(res, 400, { error: "Full name, phone, email, address, city, state, and pincode are required" });
+      sendJson(res, 400, { error: "Full name, phone, address, city, state, and pincode are required" });
       return;
     }
 
@@ -362,13 +360,12 @@ async function handleCreateCodOrder(req, res) {
     if (
       !customer.name ||
       !customer.phone ||
-      !customer.email ||
       !customer.address ||
       !customer.city ||
       !customer.state ||
       !customer.pincode
     ) {
-      sendJson(res, 400, { error: "Full name, phone, email, address, city, state, and pincode are required" });
+      sendJson(res, 400, { error: "Full name, phone, address, city, state, and pincode are required" });
       return;
     }
 

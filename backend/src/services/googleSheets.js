@@ -97,7 +97,7 @@ async function appendOrder(order) {
       order.date,
       order.customerName,
       order.phone,
-      order.email,
+      order.email || '',
       order.address,
       order.city,
       order.state,

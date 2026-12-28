@@ -568,7 +568,7 @@
     if (!form) return;
     try {
       const saved = JSON.parse(localStorage.getItem(CUSTOMER_KEY) || "{}");
-      ["name", "phone", "email", "address", "city", "state", "pincode"].forEach((key) => {
+      ["name", "phone", "address", "city", "state", "pincode"].forEach((key) => {
         if (form.elements[key] && typeof saved[key] === "string") {
           form.elements[key].value = saved[key];
         }
@@ -629,7 +629,6 @@
     const customer = {
       name: String(form.elements.name?.value || "").trim(),
       phone: String(form.elements.phone?.value || "").trim(),
-      email: String(form.elements.email?.value || "").trim(),
       address: String(form.elements.address?.value || "").trim(),
       city: String(form.elements.city?.value || "").trim(),
       state: String(form.elements.state?.value || "").trim(),
@@ -639,7 +638,6 @@
     if (
       !customer.name ||
       !customer.phone ||
-      !customer.email ||
       !customer.address ||
       !customer.city ||
       !customer.state ||
@@ -684,8 +682,7 @@
           order_id: orderData.razorpayOrder.id,
           prefill: {
             name: customer.name,
-            contact: customer.phone,
-            email: customer.email
+            contact: customer.phone
           },
           notes: {
             payment_mode: "PREPAID_ONLY",

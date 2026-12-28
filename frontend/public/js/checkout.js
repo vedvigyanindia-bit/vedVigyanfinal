@@ -42,7 +42,6 @@ function validateCheckoutPayload({ customer, items }) {
   if (
     !customer.name ||
     !customer.phone ||
-    !customer.email ||
     !customer.address ||
     !customer.city ||
     !customer.state ||
@@ -258,8 +257,7 @@ async function launchRazorpayCheckout(payload) {
       order_id: orderData.razorpayOrder.id,
       prefill: {
         name: customer.name,
-        contact: customer.phone,
-        email: customer.email || ""
+        contact: customer.phone
       },
       notes: {
         address: customer.address,

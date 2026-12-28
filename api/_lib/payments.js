@@ -129,13 +129,12 @@ function validateCheckoutPayload(customer, items, amount) {
   if (
     !customer.name ||
     !customer.phone ||
-    !customer.email ||
     !customer.address ||
     !customer.city ||
     !customer.state ||
     !customer.pincode
   ) {
-    const err = new Error("Full name, phone, email, address, city, state, and pincode are required");
+    const err = new Error("Full name, phone, address, city, state, and pincode are required");
     err.statusCode = 400;
     throw err;
   }

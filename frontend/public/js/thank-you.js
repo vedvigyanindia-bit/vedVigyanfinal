@@ -55,7 +55,7 @@
       customerEl.innerHTML = `
         <p style="margin: 0 0 4px;"><strong>Name:</strong> ${c.name || "N/A"}</p>
         <p style="margin: 0 0 4px;"><strong>Phone:</strong> ${c.phone || "N/A"}</p>
-        <p style="margin: 0 0 4px;"><strong>Email:</strong> ${c.email || "N/A"}</p>
+        ${c.email ? `<p style="margin: 0 0 4px;"><strong>Email:</strong> ${c.email}</p>` : ""}
         <p style="margin: 0 0 4px;"><strong>Address:</strong> ${c.address || ""}, ${c.city || ""}, ${c.state || ""} - ${c.pincode || ""}</p>
       `;
     }
