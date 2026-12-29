@@ -1690,21 +1690,25 @@ window.VED_VIGYAN_DATA = {
     "category": "mala",
     "slug": "tulsi-mala",
     "name": "Natural Tulsi Bead Mala (108 Beads)",
-    "price": 951,
+    "price": 851,
     "tags": [
       "mala",
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/Tulsi Mala/1.webp",
+    "image": "/public/images/products/tulsi-mala/1.webp",
     "imageAlt": "Natural Tulsi Bead Mala (108 Beads) - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/Tulsi Mala/1.webp",
-      "/product/Ved vigyan products/Tulsi Mala/2.webp",
-      "/product/Ved vigyan products/Tulsi Mala/3.webp",
-      "/product/Ved vigyan products/Tulsi Mala/tulsi jap mala.webp"
+      "/public/images/products/tulsi-mala/1.webp",
+      "/public/images/products/tulsi-mala/2.webp",
+      "/public/images/products/tulsi-mala/3.webp",
+      "/public/images/products/tulsi-mala/4.webp",
+      "/public/images/products/tulsi-mala/5.webp",
+      "/public/images/products/tulsi-mala/6.webp",
+      "/public/images/products/tulsi-mala/7.webp",
+      "/public/images/products/tulsi-mala/8.webp"
     ],
-    "certificate": "/product/Ved vigyan products/Tulsi Mala/tulsi jap mala.webp",
+    "certificate": "/public/images/products/tulsi-mala/8.webp",
     "short": "Natural sacred Tulsi wood 108 bead mala for spiritual purity and protection.",
     "description": "Natural Tulsi Bead Mala (108 Beads) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -1715,11 +1719,11 @@ window.VED_VIGYAN_DATA = {
     "seoTitle": "Natural Tulsi Bead Mala (108 Beads) - Buy Original Online | Ved Vigyan",
     "seoDescription": "Shop original Natural Tulsi Bead Mala (108 Beads) online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/tulsi-mala",
-    "discountPercent": 57,
+    "discountPercent": 61,
     "originalPrice": 2200,
     "rating": 4.7,
     "inStock": true,
-    "updatedAt": "2026-12-21T13:27:08.359Z"
+    "updatedAt": "2026-12-29T10:01:42.601Z"
   },
   {
     "id": "vv_p43",
