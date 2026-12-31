@@ -239,22 +239,27 @@ window.VED_VIGYAN_DATA = {
     "category": "rudraksha",
     "slug": "3-mukhi-rudraksh",
     "name": "3 Mukhi Rudraksha (Tri Mukhi)",
-    "price": 1999,
+    "price": 1850,
     "tags": [
       "rudraksha",
       "authentic",
       "vedic"
     ],
-    "image": "/product/Ved vigyan products/3 Mukhi Rudraksh/1.webp",
+    "image": "/public/images/products/3-mukhi-rudraksh/1.webp",
     "imageAlt": "3 Mukhi Rudraksha (Tri Mukhi) - Authentic Ved Vigyan Original Product",
     "images": [
-      "/product/Ved vigyan products/3 Mukhi Rudraksh/1.webp",
-      "/product/Ved vigyan products/3 Mukhi Rudraksh/2.webp",
-      "/product/Ved vigyan products/3 Mukhi Rudraksh/3.webp",
+      "/public/images/products/3-mukhi-rudraksh/1.webp",
+      "/public/images/products/3-mukhi-rudraksh/2.webp",
+      "/public/images/products/3-mukhi-rudraksh/3.webp",
       "/public/images/products/3-mukhi-rudraksh/4.webp",
-      "/public/images/products/3-mukhi-rudraksh/5.webp"
+      "/public/images/products/3-mukhi-rudraksh/5.webp",
+      "/public/images/products/3-mukhi-rudraksh/6.webp",
+      "/public/images/products/3-mukhi-rudraksh/7.webp",
+      "/public/images/products/3-mukhi-rudraksh/8.webp",
+      "/public/images/products/3-mukhi-rudraksh/9.webp",
+      "/public/images/products/3-mukhi-rudraksh/10.webp"
     ],
-    "certificate": "/public/images/products/3-mukhi-rudraksh/5.webp",
+    "certificate": "/public/images/products/3-mukhi-rudraksh/10.webp",
     "short": "Authentic 3 Mukhi Rudraksha for self-confidence, energy, and vitality.",
     "description": "3 Mukhi Rudraksha (Tri Mukhi) is an authentic spiritual item carefully sourced and verified by Ved Vigyan. Each piece is energized following Vedic traditions to provide peace, balance, and positive energy for daily wear and ritual practice.",
     "bullets": [
@@ -266,10 +271,10 @@ window.VED_VIGYAN_DATA = {
     "seoDescription": "Shop original 3 Mukhi Rudraksha (Tri Mukhi) online at Ved Vigyan. Comes with lab certificate, free spiritual guidance, and fast delivery across India.",
     "url": "/products/3-mukhi-rudraksh",
     "originalPrice": 4500,
-    "discountPercent": 56,
+    "discountPercent": 59,
     "rating": 4.6,
     "inStock": true,
-    "updatedAt": "2026-12-26T04:23:38.520Z"
+    "updatedAt": "2026-12-31T09:20:01.156Z"
   },
   {
     "id": "vv_p06",
